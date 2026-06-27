@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI FAQ Chatbot — CodeAlpha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="root">
+
+    <!-- Header -->
+    <div class="hdr">
+      <div class="badge">🤖 CodeAlpha AI Internship — Task 2</div>
+      <h1>AI & Technology FAQ Chatbot</h1>
+      <p>NLP-powered · Cosine Similarity Matching · 30+ FAQs</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+      <div class="stat"><span class="statn">30+</span><span class="statl">FAQs</span></div>
+      <div class="stat"><span class="statn" id="qCount">0</span><span class="statl">Asked</span></div>
+      <div class="stat"><span class="statn" id="accEl">—</span><span class="statl">Avg Match</span></div>
+    </div>
+
+    <!-- Chat Window -->
+    <div class="chatbox" id="chatbox"></div>
+
+    <!-- Suggestion Chips -->
+    <div class="suggestions" id="sugs">
+      <button class="sug">What is AI?</button>
+      <button class="sug">How does machine learning work?</button>
+      <button class="sug">What is deep learning?</button>
+      <button class="sug">What is NLP?</button>
+      <button class="sug">What is a neural network?</button>
+    </div>
+
+    <!-- Input Row -->
+    <div class="inputrow">
+      <input id="userInput" class="dinput" placeholder="Ask me anything about AI & Technology..." />
+      <button class="sendbtn" id="sendBtn">Send ➤</button>
+    </div>
+
+  </div>
+
+  <script src="js/faqs.js"></script>
+  <script src="js/nlp.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
